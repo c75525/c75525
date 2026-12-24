@@ -122,6 +122,10 @@ body.splash-body * { color: var(--text) !important; border-color: var(--border) 
 .splash-copy h1, .splash-copy p, .splash-copy li, .splash-copy label, .splash-copy button, .splash-enter, .splash-archive { font-size: 1rem !important; font-weight: 400; }
 .splash-copy h1 { margin: 0 0 1.5rem; }
 .splash-copy p { margin: 1.4rem 0; }
+@media (min-width: 900px) {
+  .splash-copy { line-height: 1.3; }
+  .splash-copy p, .splash-copy blockquote p { font-size: .875rem !important; margin: 1rem 0; }
+}
 .splash-copy ol { margin: 0; padding-left: 1.3rem; }
 .coordinate-form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
 .tube-map-wrap .coordinate-form { width: 100%; margin: 1.5rem 0 0; justify-content: flex-start; text-align: left; }
