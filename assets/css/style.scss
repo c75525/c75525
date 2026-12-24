@@ -111,6 +111,15 @@ body.splash-body * { color: var(--text) !important; border-color: var(--border) 
   transform: translateY(0);
 }
 .splash-copy { position: relative; z-index: 3; width: min(100%, 430px); margin: 0 auto; line-height: 1.15; }
+
+/* Desktop threshold: one 16-column field shared by the logo, prose, and tube map. */
+@media (min-width: 900px) {
+  .splash { display: grid; grid-template-columns: repeat(16, minmax(0, 1fr)); column-gap: 1.25rem; align-items: start; }
+  .splash-art { grid-column: 1 / -1; width: 100%; max-width: none; }
+  .splash-copy { grid-column: 1 / span 5; width: 100%; margin: 0; }
+  .tube-map-wrap { grid-column: 7 / -1; width: 100%; margin: 0; align-self: center; }
+  .splash > .coordinate-form { grid-column: 1 / span 5; width: 100%; margin: 1.5rem 0 0; justify-content: flex-start; }
+}
 .splash-copy h1, .splash-copy p, .splash-copy li, .splash-copy label, .splash-copy button, .splash-enter, .splash-archive { font-size: 1rem !important; font-weight: 400; }
 .splash-copy h1 { margin: 0 0 1.5rem; }
 .splash-copy p { margin: 1.4rem 0; }
