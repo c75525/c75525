@@ -111,6 +111,7 @@ body.splash-body * { color: var(--text) !important; border-color: var(--border) 
   transform: translateY(0);
 }
 .splash-copy { position: relative; z-index: 3; width: min(100%, 430px); margin: 0 auto; line-height: 1.15; }
+.splash-copy blockquote { padding-right: 0; }
 
 /* Compact four-column threshold: outer columns are margins; inner columns carry the content. */
 @media (min-width: 900px) {
