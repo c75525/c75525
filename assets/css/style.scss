@@ -129,7 +129,6 @@ body.splash-body * { color: var(--text) !important; border-color: var(--border) 
   .splash-copy { line-height: 1.3; }
   .splash-copy p, .splash-copy blockquote p { margin: 1rem 0; }
 }
-.splash-copy blockquote p { font-size: 1.125rem !important; line-height: 1.28; }
 .splash-copy ol { margin: 0; padding-left: 1.3rem; }
 .splash-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.25rem; align-items: start; width: min(100%, 850px); margin: 1.5rem auto 0; }
 .coordinate-form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
@@ -160,6 +159,11 @@ body.splash-body * { color: var(--text) !important; border-color: var(--border) 
 .splash-archive { margin: 1rem 0 0; }
 .splash a { text-decoration: none; }
 .splash a:hover, .splash a:focus-visible { text-decoration: underline; outline: none; }
+@media (min-width: 900px) {
+  .splash .splash-copy, .splash .splash-copy *,
+  .splash .splash-controls, .splash .splash-controls *,
+  .splash .tube-map-fallback, .splash .tube-map-fallback * { font-size: clamp(1rem, 1.667vw, 1.5rem) !important; }
+}
 
 /* Authored in the private post studio's layered-photo composer. */
 .image-collage { position: relative; overflow: hidden; min-height: 520px; margin: 2rem 0; }
