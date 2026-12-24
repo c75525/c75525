@@ -29,14 +29,13 @@ layout: splash
       <g class="tube-map-nodes" id="tube-map-nodes"></g>
     </svg>
     <noscript><p class="tube-map-fallback">The interactive tube map needs JavaScript. <a href="{{ '/archive/' | relative_url }}">Browse the archive.</a></p></noscript>
+    <form class="coordinate-form" id="coordinate-form" novalidate>
+      <label for="coordinate-input">go to coordinates</label>
+      <input id="coordinate-input" name="coordinate" type="text" inputmode="text" autocomplete="off" placeholder="(x, y)" aria-describedby="coordinate-status">
+      <button type="submit">go</button>
+      <span id="coordinate-status" class="coordinate-status" role="status"></span>
+    </form>
   </div>
-
-  <form class="coordinate-form" id="coordinate-form" novalidate>
-    <label for="coordinate-input">go to coordinates</label>
-    <input id="coordinate-input" name="coordinate" type="text" inputmode="text" autocomplete="off" placeholder="(x, y)" aria-describedby="coordinate-status">
-    <button type="submit">go</button>
-    <span id="coordinate-status" class="coordinate-status" role="status"></span>
-  </form>
 </section>
 <script src="{{ '/assets/js/wishing-well.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
