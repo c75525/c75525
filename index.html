@@ -13,12 +13,6 @@ layout: splash
     <blockquote>
       <p>“The nucleus, throned, and overlooking an audience of ring objects, is arbitrary. Its contents no more and no less important than its commoners. In affordance of newcomers a tube world's concentric mass begins to swell, while the core, oxidized; a little wiser, begins to harden. Bands of images and sometimes words, videos, and occasional computer graphics accrete a crust.”</p>
     </blockquote>
-
-    {% if tube_posts.size > 0 %}
-      <p class="splash-enter"><a id="random-entry" href="{{ tube_posts.first.url | relative_url }}">enter</a></p>
-    {% else %}
-      <p class="splash-enter"><a href="{{ '/archive/' | relative_url }}">archive</a></p>
-    {% endif %}
   </div>
 
   <div class="tube-map-wrap">
@@ -29,6 +23,14 @@ layout: splash
       <g class="tube-map-nodes" id="tube-map-nodes"></g>
     </svg>
     <noscript><p class="tube-map-fallback">The interactive tube map needs JavaScript. <a href="{{ '/archive/' | relative_url }}">Browse the archive.</a></p></noscript>
+  </div>
+
+  <div class="splash-controls">
+    {% if tube_posts.size > 0 %}
+      <p class="splash-enter"><a id="random-entry" href="{{ tube_posts.first.url | relative_url }}">enter</a></p>
+    {% else %}
+      <p class="splash-enter"><a href="{{ '/archive/' | relative_url }}">archive</a></p>
+    {% endif %}
     <form class="coordinate-form" id="coordinate-form" novalidate>
       <label for="coordinate-input">go to coordinates</label>
       <input id="coordinate-input" name="coordinate" type="text" inputmode="text" autocomplete="off" placeholder="(x, y)" aria-describedby="coordinate-status">
