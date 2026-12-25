@@ -120,7 +120,12 @@ body.splash-body * { color: var(--text) !important; border-color: var(--border) 
   .splash-copy { grid-column: 2; grid-row: 2; width: 100%; margin: 0; }
   .tube-map-wrap { grid-column: 3; grid-row: 2; width: 100%; margin: 0; align-self: center; }
   .splash .splash-controls { grid-column: 2 / span 2; grid-row: 3; width: 100%; margin: 1.5rem 0 0; }
-  .splash-controls .coordinate-form { padding-left: 6.25%; }
+  .splash .splash-controls .coordinate-form {
+    width: min(100%, 850px);
+    margin: 0 auto;
+    /* Match the centered SVG, then its left leg at x=50 in an 800-unit viewBox. */
+    padding-left: min(6.25%, 53.125px);
+  }
 }
 .splash-copy h1, .splash-copy p, .splash-copy li, .splash-copy label, .splash-copy button, .splash-enter, .splash-archive { font-size: 1rem !important; font-weight: 400; }
 .splash-copy h1 { margin: 0 0 1.5rem; }
